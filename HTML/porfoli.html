@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hussien Mahmoud — Developer & Problem Solver</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="porfoli.css" />
+</head>
+<body>
+
+<!-- CURSOR -->
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">&lt;<span>dev</span>/&gt;</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#learning">Learning</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <div class="hero-tag reveal">Available for opportunities</div>
+    <h1 class="hero-name reveal">
+      <span class="line1">Hussien Mahmoud</span>
+      <span class="line2">Developer</span>
+    </h1>
+    <p class="hero-sub reveal">
+      <span id="typewriter"></span><span class="cursor-blink">|</span>
+    </p>
+    <div class="hero-cta reveal">
+      <a href="#projects" class="btn btn-primary">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        View Projects
+      </a>
+      <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+    </div>
+  </div>
+  <div class="hero-scroll">Scroll</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-label reveal">01 — About</div>
+  <h2 class="reveal">Who I Am</h2>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>I am a <strong>motivated learner</strong> focused on building practical software solutions using Python and web technologies.</p>
+      <p>I prioritize <strong>hands-on problem solving</strong> and continuously improve my skills through real-world projects and structured learning.</p>
+      <p>Passionate about <strong>cybersecurity</strong>, software development, and turning complex ideas into clean, functional code. Always building, always learning.</p>
+      <div class="interests">
+        <span class="tag">Python</span>
+        <span class="tag">Web Dev</span>
+        <span class="tag">Cybersecurity</span>
+        <span class="tag">Algorithms</span>
+        <span class="tag">Open Source</span>
+        <span class="tag">Problem Solving</span>
+      </div>
+    </div>
+    <div class="about-stats reveal">
+      <div class="stat-card">
+        <div class="stat-num">2+</div>
+        <div class="stat-label">Years Learning</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">10+</div>
+        <div class="stat-label">Projects Built</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">5+</div>
+        <div class="stat-label">Technologies</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">∞</div>
+        <div class="stat-label">Curiosity</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="inner">
+    <div class="section-label reveal">02 — Skills</div>
+    <h2 class="reveal">Technical Stack</h2>
+    <div class="skills-grid">
+      <!-- Programming -->
+      <div class="skill-group reveal">
+        <span class="skill-group-icon">⌨️</span>
+        <div class="skill-group-title">Programming</div>
+        <div class="skill-item">
+          <span class="skill-name">Python</span>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="80"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">HTML</span>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="45"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">C (Basics)</span>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="35"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Flask / Django</span>
+          <span class="skill-badge">Early</span>
+        </div>
+      </div>
+      <!-- CS Fundamentals -->
+      <div class="skill-group reveal">
+        <span class="skill-group-icon">🧠</span>
+        <div class="skill-group-title">CS Fundamentals</div>
+        <div class="skill-item">
+          <span class="skill-name">Data Structures</span>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="55"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Algorithms</span>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="50"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">OS Concepts</span>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="40"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Computer Architecture</span>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="45"></div></div>
+        </div>
+      </div>
+      <!-- Tools -->
+      <div class="skill-group reveal">
+        <span class="skill-group-icon">🛠️</span>
+        <div class="skill-group-title">Tools & Technologies</div>
+        <div class="skill-item">
+          <span class="skill-name">Git & GitHub</span>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="50"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">BeautifulSoup</span>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="45"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Selenium</span>
+          <div class="skill-bar-wrap"><div class="skill-bar" data-width="35"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">APIs & Automation</span>
+          <span class="skill-badge">Exploring</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-label reveal">03 — Projects</div>
+  <h2 class="reveal">Things I've Built</h2>
+  <div class="projects-grid">
+
+    <div class="project-card reveal">
+      <div class="project-num">001</div>
+      <div class="project-title">Python Problem-Solving Scripts</div>
+      <div class="project-desc">A collection of Python scripts that simulate real-world user input scenarios. Focused on OOP principles, dictionary manipulation, and clean logic flow to solve practical problems efficiently.</div>
+      <div class="project-tags">
+        <span class="project-tag">Python</span>
+        <span class="project-tag">OOP</span>
+        <span class="project-tag">Logic Building</span>
+      </div>
+      <div class="project-links">
+        <a href="#" class="proj-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          GitHub
+        </a>
+        <a href="#" class="proj-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          Live Demo
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="project-num">002</div>
+      <div class="project-title">Web Scraping Toolkit</div>
+      <div class="project-desc">Exploration of web scraping using BeautifulSoup and Selenium. Built scrapers to extract and parse structured data from websites, learning automation concepts and HTML traversal techniques.</div>
+      <div class="project-tags">
+        <span class="project-tag">Python</span>
+        <span class="project-tag">BeautifulSoup</span>
+        <span class="project-tag">Selenium</span>
+      </div>
+      <div class="project-links">
+        <a href="#" class="proj-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          GitHub
+        </a>
+        <a href="#" class="proj-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          Live Demo
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="project-num">003</div>
+      <div class="project-title">Logic & Algorithm Exercises</div>
+      <div class="project-desc">Structured programming exercises focusing on data structures and algorithmic thinking. Problems range from array manipulation to recursive functions, building a strong foundation for competitive programming.</div>
+      <div class="project-tags">
+        <span class="project-tag">Python</span>
+        <span class="project-tag">Algorithms</span>
+        <span class="project-tag">DSA</span>
+      </div>
+      <div class="project-links">
+        <a href="#" class="proj-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          GitHub
+        </a>
+        <a href="#" class="proj-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          Live Demo
+        </a>
+      </div>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="project-num">004</div>
+      <div class="project-title">Web App (Flask/Django Exploration)</div>
+      <div class="project-desc">Beginner-level exploration of Python web frameworks. Experimenting with routing, templates, and request handling to understand the fundamentals of how backend web applications are structured.</div>
+      <div class="project-tags">
+        <span class="project-tag">Flask</span>
+        <span class="project-tag">Django</span>
+        <span class="project-tag">Web Dev</span>
+      </div>
+      <div class="project-links">
+        <a href="#" class="proj-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          GitHub
+        </a>
+        <a href="#" class="proj-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          Live Demo
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- LEARNING -->
+<section id="learning">
+  <div class="inner">
+    <div class="section-label reveal">04 — Learning</div>
+    <h2 class="reveal">Currently Growing</h2>
+    <div class="learning-grid">
+      <div class="learning-items">
+        <div class="learning-item reveal">
+          <span class="learning-icon">📊</span>
+          <div>
+            <div class="learning-title">Data Structures & Algorithms</div>
+            <div class="learning-desc">Deep diving into practical DSA — trees, graphs, dynamic programming — with a focus on real-world applications and problem-solving efficiency.</div>
+          </div>
+        </div>
+        <div class="learning-item reveal">
+          <span class="learning-icon">🌐</span>
+          <div>
+            <div class="learning-title">Full Web Development</div>
+            <div class="learning-desc">Building on HTML foundations, planning to expand into CSS, JavaScript, and eventually full-stack development.</div>
+          </div>
+        </div>
+        <div class="learning-item reveal">
+          <span class="learning-icon">🔒</span>
+          <div>
+            <div class="learning-title">Cybersecurity & Ethical Hacking</div>
+            <div class="learning-desc">Exploring security fundamentals, vulnerabilities, and ethical hacking methodology at an early stage. Deeply interested in this field.</div>
+          </div>
+        </div>
+        <div class="initiative-badge reveal">
+          <span class="initiative-icon">🦁</span>
+          <div class="initiative-text">
+            <div class="t1">Digital Egypt Cubs Initiative</div>
+            <div class="t2">Level 2 — National Tech Education Program</div>
+          </div>
+        </div>
+      </div>
+      <div class="progress-section reveal">
+        <div class="progress-item">
+          <div class="progress-header">
+            <span class="progress-name">Python</span>
+            <span class="progress-pct">80%</span>
+          </div>
+          <div class="progress-track"><div class="progress-fill" data-width="80"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-header">
+            <span class="progress-name">Data Structures & Algorithms</span>
+            <span class="progress-pct">55%</span>
+          </div>
+          <div class="progress-track"><div class="progress-fill" data-width="55"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-header">
+            <span class="progress-name">Web Development (HTML)</span>
+            <span class="progress-pct">45%</span>
+          </div>
+          <div class="progress-track"><div class="progress-fill" data-width="45"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-header">
+            <span class="progress-name">Git & Version Control</span>
+            <span class="progress-pct">50%</span>
+          </div>
+          <div class="progress-track"><div class="progress-fill" data-width="50"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-header">
+            <span class="progress-name">Cybersecurity Fundamentals</span>
+            <span class="progress-pct">20%</span>
+          </div>
+          <div class="progress-track"><div class="progress-fill" data-width="20"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-header">
+            <span class="progress-name">Web Scraping / Automation</span>
+            <span class="progress-pct">45%</span>
+          </div>
+          <div class="progress-track"><div class="progress-fill" data-width="45"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-label reveal" style="justify-content:center">05 — Contact</div>
+  <div class="contact-headline reveal">Let's Build Something<br><em>Together</em></div>
+  <p class="contact-sub reveal">Open to collaborations, learning opportunities, and interesting projects. Drop a message — I always respond.</p>
+  <div class="contact-links reveal">
+    <a href="/cdn-cgi/l/email-protection#7d0412080f3d18101c1411531e1210" class="contact-link">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      Email Me
+    </a>
+    <a href="https://github.com/" target="_blank" class="contact-link">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+      GitHub
+    </a>
+    <a href="https://linkedin.com/" target="_blank" class="contact-link">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+      LinkedIn
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>Designed & Built with <span>♥</span> — 2025</p>
+</footer>
+
+<!-- ─── JAVASCRIPT ──────────────────────────────────────── -->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+<script src="porfoli.js"></script>
+</body>
+</html>
